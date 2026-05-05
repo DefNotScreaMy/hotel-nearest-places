@@ -1,0 +1,10 @@
+Library Versions:
+Flask: 3.0.0
+Flask-CORS: 4.0.1
+Logging: N/A
+Groq: Not available
+Requests: 2.31.0
+JSON: Built-in
+re: Built-in
+Overpy: 0.7
+Geopy: 2.4.1
